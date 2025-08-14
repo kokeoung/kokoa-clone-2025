@@ -6,8 +6,6 @@
 .user-component__column:first-child {
     display: flex;
     align-items: center;
-    position: sticky;
-    top: 155px;
 }
 
 .user-component__avatar {
